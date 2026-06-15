@@ -1,0 +1,7 @@
+alpha in rgb > how transparent we want the color should be mostly on background.
+alt (html img attribute) > describe our image on a speaking level.
+
+the width and max-width works hand to hand with each other, and height is an hard coded value for some cases.
+size can also be set as vh/vw instead of px > vh basically means screen height/width respectfully.
+we use target = "_blank" for link to be in new tab.
+!important > use to extremely specify a style for n element in css. 
